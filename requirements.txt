@@ -1,0 +1,12 @@
+streamlit
+ollama
+sentence-transformers
+faiss-cpu
+pypdf
+numpy
+pandas
+matplotlib
+sounddevice
+scipy
+openai-whisper
+torch

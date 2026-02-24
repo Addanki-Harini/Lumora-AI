@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+vector_store/
+data/
+*.mp3
+*.wav
+.env
